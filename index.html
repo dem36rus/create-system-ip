@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Система управления ИП - Главная</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+        body { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; padding: 20px; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .header { background: white; border-radius: 15px; padding: 30px; margin-bottom: 20px; text-align: center; }
+        .modules { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 30px; }
+        .module { background: white; border-radius: 15px; padding: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .module h3 { margin-bottom: 15px; color: #2c3e50; display: flex; align-items: center; gap: 10px; }
+        .buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+        .btn { padding: 10px 15px; background: #f8f9fa; border: none; border-radius: 8px; cursor: pointer; transition: all 0.3s; }
+        .btn:hover { background: #3498db; color: white; transform: translateY(-2px); }
+        .footer { text-align: center; color: white; padding: 20px; margin-top: 30px; }
+        .quick-text { margin-top: 20px; font-size: 14px; color: #666; line-height: 1.5; }
+        .quick-text a { color: #3498db; text-decoration: none; font-weight: bold; }
+        .quick-text a:hover { text-decoration: underline; }
+        
+        /* Стили для футер-модулей */
+        .footer-modules { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr)); 
+            gap: 20px; 
+            margin-bottom: 30px; 
+        }
+        .footer-module { 
+            background: white; 
+            border-radius: 15px; 
+            padding: 25px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .footer-module h3 { 
+            margin-bottom: 15px; 
+            color: #2c3e50; 
+            display: flex; 
+            align-items: center; 
+            gap: 10px; 
+        }
+        .system-text { 
+            font-size: 14px; 
+            color: #666; 
+            line-height: 1.6; 
+            margin-top: 15px;
+        }
+        .system-text p { 
+            margin-bottom: 10px; 
+        }
+        .system-text a { 
+            color: #3498db; 
+            text-decoration: none; 
+            font-weight: bold; 
+        }
+        .system-text a:hover { 
+            text-decoration: underline; 
+        }
+        
+        /* Адаптивность для футер-модулей */
+        @media (max-width: 1100px) {
+            .footer-modules {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 style="display: flex; align-items: center; justify-content: center; gap: 15px; color: #2c3e50;">
+                <span style="font-size: 2.5rem;">🏢</span>
+                <span>Система управления ИП</span>
+            </h1>
+            <p style="color: #7f8c8d; margin-top: 10px;">Модульная система с поддержкой 3D/BIM и интеграцией с Odoo</p>
+        </div>
+
+        <div class="modules">
+            <div class="module">
+                <h3><span>👋</span> Новым сотрудникам</h3>
+                <p>Быстрый старт в компании</p>
+                <div class="buttons">
+                    <button class="btn" onclick="alert('Модуль: С чего начать')">🚀 С чего начать</button>
+                    <button class="btn" onclick="alert('Модуль: Полный курс')">🎯 Полный курс</button>
+                </div>
+            </div>
+
+            <div class="module">
+                <h3><span>🏢</span> О компании</h3>
+                <p>Информация о компании, команда, база знаний</p>
+                <div class="buttons">
+                    <button class="btn" onclick="window.location.href='009_Модули/about_company.html'">📖 О нас</button>
+                    <button class="btn" onclick="window.location.href='014_База_Знаний/'">📚 База знаний</button>
+                    <button class="btn" onclick="alert('Модуль: Команда')">👥 Команда</button>
+                </div>
+            </div>
+
+            <div class="module">
+                <h3><span>🤝</span> Клиенты/Контрагенты</h3>
+                <p>Управление клиентской базой и договорами</p>
+                <div class="buttons">
+                    <button class="btn" onclick="alert('Создайте модуль: Создать-МодульКлиентов.ps1')">👥 База клиентов</button>
+                    <button class="btn" onclick="alert('Создайте модуль: Создать-МодульДоговоров.ps1')">📄 Договоры</button>
+                </div>
+            </div>
+
+            <div class="module">
+                <h3><span>📦</span> Заказы</h3>
+                <p>Полный цикл работы с заказами</p>
+                <div class="buttons">
+                    <button class="btn" onclick="alert('Создайте модуль: Создать-МодульЗаказов.ps1')">📋 Дашборд</button>
+                    <button class="btn" onclick="alert('Создайте модуль: Создать-МодульФинансов.ps1')">💰 Финансы</button>
+                    <button class="btn" onclick="alert('Создайте модуль: Создать-МодульСчетов.ps1')">🧾 Счета</button>
+                </div>
+            </div>
+
+            <div class="module">
+                <h3><span>📐</span> Проекты (с 3D/BIM)</h3>
+                <p>Управление проектами с поддержкой 3D моделей</p>
+                <div class="buttons">
+                    <button class="btn" onclick="alert('Создайте модуль: Создать-МодульПроектов.ps1')">📁 Все проекты</button>
+                    <button class="btn" onclick="alert('Запустите: Создать-Модуль3DBIM.ps1')">🏗️ 3D/BIM просмотр</button>
+                    <button class="btn" onclick="alert('Создайте модуль: Создать-МодульЗадач.ps1')">✅ Задачи</button>
+                    <button class="btn" onclick="alert('Модуль: Менеджеры')">👨‍💼 Менеджеры</button>
+                    <button class="btn" onclick="alert('Модуль: Сотрудники')">👷 Сотрудники</button>
+                </div>
+            </div>
+
+            <div class="module">
+                <h3><span>📨</span> Корреспонденция</h3>
+                <p>Учет входящей и исходящей почты</p>
+                <div class="buttons">
+                    <button class="btn" onclick="alert('Создайте модуль: Создать-МодульПочты.ps1')">📥 Входящие</button>
+                    <button class="btn" onclick="alert('Создайте модуль: Создать-МодульШаблонов.ps1')">📝 Шаблоны</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Футер-модули -->
+        <div class="footer-modules">
+            <!-- Первый футер-модуль: Быстрые действия -->
+            <div class="footer-module">
+                <h3><span>⚡</span> Быстрые действия</h3>
+                <p>Быстрый доступ к основным операциям системы</p>
+                <div class="buttons">
+                    <button class="btn" onclick="alert('Модуль: Добавить клиента')">➕ Добавить клиента</button>
+                    <button class="btn" onclick="alert('Модуль: создать заказ')">🧾 создать заказ</button>
+                    <button class="btn" onclick="alert('Модуль: Создать проект')">📁 Создать проект</button>
+                    <button class="btn" onclick="alert('Модуль: Новый документ')">📄 Новый документ</button>
+                    <button class="btn" onclick="alert('Модуль: Резервная копия')">💾 Резервная копия</button>
+                </div>
+            </div>
+            
+            <!-- Второй футер-модуль: Система готова к расширению -->
+            <div class="footer-module">
+                <h3><span>🚀</span> Расширение системы</h3>
+                <div class="system-text">
+                    <p><strong>🚀 Система готова к расширению!</strong></p>
+                    <p>Каждый модуль можно добавлять отдельным PS1 скриптом. Все модули будут автоматически появляться в этом меню.</p>
+                    <p><a href="#" onclick="window.open('Шаблон_модуля.ps1')">📋 Посмотреть шаблон модуля</a></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Система управления ИП • Версия 1.0 • © 2024</p>
+            <p style="margin-top: 10px; opacity: 0.8;">
+                <a href="#" onclick="alert('О системе')" style="color: white; margin: 0 10px;">О системе</a> • 
+                <a href="#" onclick="alert('Помощь')" style="color: white; margin: 0 10px;">Помощь</a> • 
+                <a href="#" onclick="window.open('README.txt')" style="color: white; margin: 0 10px;">Документация</a>
+            </p>
+        </div>
+    </div>
+
+    <script>
+        console.log('🚀 Система управления ИП загружена');
+        console.log('🎯 Модульная архитектура готова к расширению');
+        console.log('🏗️  Поддержка 3D/BIM: запланирована');
+        console.log('🔗  Интеграция с Odoo: атрибуты настроены');
+    </script>
+</body>
+</html>
